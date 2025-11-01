@@ -1,0 +1,17 @@
+SCREENSHOT PLACEHOLDER
+
+To complete your WordPress theme, you need to add a screenshot.png file.
+
+Requirements:
+- Filename: screenshot.png
+- Dimensions: 1200 x 900 pixels (recommended)
+- Format: PNG
+- Content: A preview image of your theme's design
+
+This screenshot will be displayed in the WordPress admin panel when users browse themes.
+
+You can create this screenshot by:
+1. Setting up the theme on a WordPress installation
+2. Taking a screenshot of your homepage
+3. Cropping it to 1200 x 900 pixels
+4. Saving it as screenshot.png in the theme root directory
